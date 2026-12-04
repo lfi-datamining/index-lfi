@@ -6,7 +6,9 @@
 
 # [Некоторые указания по регрессионному анализу](regMan1.md)
 
-# [Неплохой пример анализа данных Адронного коллайдера](https://www.kaggle.com/code/swarnava007/higgs-bosson-ml)
+# [Неплохой пример анализа данных Адронного коллайдера (немного переусложненный)](https://www.kaggle.com/code/swarnava007/higgs-bosson-ml)
+
+# [Еще один пример, близкий к идеальному](https://github.com/lfi-datamining/Regression_Applied_to_Materials_Engineering)
 
 # Примеры наборов данных
 
